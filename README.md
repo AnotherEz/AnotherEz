@@ -36,22 +36,27 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnotherEz&theme=prussian" width="100%" alt="Contributions over the last year" />
+  <img src="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/card-profile-details.svg" width="100%" alt="Contributions over the last year" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AnotherEz&background=172F45&border=1E3A5F&stroke=1E3A5F&ring=38A0FF&fire=38A0FF&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=38A0FF&sideLabels=38A0FF&dates=94A3B8" height="145" alt="GitHub contribution streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AnotherEz&theme=prussian&utcOffset=-5" height="145" alt="Hours of the day when I commit the most" />
+  <img src="https://streak-stats.demolab.com?user=AnotherEz&background=000000&border=1E3A5F&stroke=1E3A5F&ring=38A0FF&fire=38A0FF&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=38A0FF&sideLabels=38A0FF&dates=94A3B8" height="145" alt="GitHub contribution streak" />
+  <img src="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/card-productive-time.svg" height="145" alt="Hours of the day when I commit the most" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AnotherEz&layout=compact&langs_count=6&bg_color=172f45&title_color=38a0ff&text_color=cbd5e1&border_color=1e3a5f" height="170" alt="Most used languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AnotherEz&theme=prussian" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AnotherEz&layout=compact&langs_count=6&bg_color=000000&title_color=38a0ff&text_color=cbd5e1&border_color=1e3a5f" height="170" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/card-stats.svg" height="170" alt="GitHub stats" />
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/github-snake.svg" alt="Snake animation over my contribution graph" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AnotherEz/AnotherEz/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contributions" width="100%" />
 </picture>
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="" /> Connect with me</h2>
