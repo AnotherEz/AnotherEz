@@ -40,8 +40,8 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AnotherEz&background=172F45&border=1E3A5F&stroke=1E3A5F&ring=38A0FF&fire=38A0FF&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=38A0FF&sideLabels=38A0FF&dates=94A3B8" height="170" alt="GitHub contribution streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AnotherEz&theme=prussian&utcOffset=-5" height="170" alt="Hours of the day when I commit the most" />
+  <img src="https://streak-stats.demolab.com?user=AnotherEz&background=172F45&border=1E3A5F&stroke=1E3A5F&ring=38A0FF&fire=38A0FF&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=38A0FF&sideLabels=38A0FF&dates=94A3B8" height="145" alt="GitHub contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AnotherEz&theme=prussian&utcOffset=-5" height="145" alt="Hours of the day when I commit the most" />
 </p>
 
 <p align="center">
