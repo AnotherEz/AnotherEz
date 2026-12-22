@@ -39,6 +39,7 @@ jobs:
           # dist/ lo crea el contenedor de la serpiente como root: se junta todo en otra carpeta
           mkdir site
           cp dist/*.svg profile-3d-contrib/profile-3d-blue.svg site/
+          python3 .github/loop-3d.py site/profile-3d-blue.svg
           # Pac-Man: cuadritos en azul en lugar de verde
           sed -i -e 's/#0e4429/#0c4a6e/gI' -e 's/#006d32/#0369a1/gI' -e 's/#26a641/#0ea5e9/gI' -e 's/#39d353/#7dd3fc/gI' site/pacman-contribution-graph*.svg
           # Tarjetas: mismas letras, fondo negro
